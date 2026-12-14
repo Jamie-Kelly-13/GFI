@@ -1,20 +1,20 @@
 {
   "battery": {
-    "checked_at": "2026-12-07T17:50:12.393186+00:00",
+    "checked_at": "2026-12-14T23:51:13.654405+00:00",
     "file_url": "https://assets.publishing.service.gov.uk/media/6a15faac5e28c5cac81cf144/MCS_domestic_retrofit_battery_installations_2025_2026.xlsx",
     "latest_period": "2026-03",
     "ok": true,
     "source_page": "https://www.gov.uk/government/statistics/mcs-certified-domestic-battery-installation-statistics"
   },
   "heat_pump": {
-    "checked_at": "2026-12-07T17:50:11.481190+00:00",
-    "file_url": "https://assets.publishing.service.gov.uk/media/6aa1590392e72b8ac437efd7/heat-pump-deployment-tables-q2-2026.xlsx",
-    "latest_period": "2026 Q2",
+    "checked_at": "2026-12-14T23:51:12.674713+00:00",
+    "file_url": "https://assets.publishing.service.gov.uk/media/6b16a61db9dd7b9767124010/Heat_pump_deployment_quarterly_statistics__United_Kingdom__Q3_2026.xlsx",
+    "latest_period": "2026 Q3",
     "ok": true,
-    "source_page": "https://www.gov.uk/government/statistics/heat-pump-deployment-statistics-june-2026"
+    "source_page": "https://www.gov.uk/government/statistics/heat-pump-deployment-statistics-september-2026"
   },
   "solar": {
-    "checked_at": "2026-12-07T17:50:14.389944+00:00",
+    "checked_at": "2026-12-14T23:51:14.883464+00:00",
     "file_url": "https://assets.publishing.service.gov.uk/media/6b06afbedd1c746a6c9dbe61/ET_6.3_SOLAR_PV_NOV_26.xlsx",
     "latest_period": "2026-10",
     "ok": true,
